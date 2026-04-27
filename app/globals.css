@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: #f5efe6;
+  --foreground: #172033;
+  --muted: #667085;
+  --card: rgba(255, 255, 255, 0.82);
+  --card-border: rgba(23, 32, 51, 0.08);
+  --accent: #ff7a59;
+  --accent-strong: #db5b38;
+  --secondary: #f97316;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--foreground);
+  background:
+    radial-gradient(circle at 12% 12%, rgba(255, 122, 89, 0.22), transparent 22%),
+    radial-gradient(circle at 88% 10%, rgba(249, 115, 22, 0.18), transparent 20%),
+    radial-gradient(circle at 50% 100%, rgba(255, 214, 153, 0.25), transparent 30%),
+    linear-gradient(180deg, #f8f3eb 0%, #f2ebe1 48%, #efe7db 100%);
+  font-family: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  color: #fff;
+  background: rgba(217, 72, 43, 0.9);
+}
